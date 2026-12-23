@@ -1,0 +1,24 @@
+` tag.
+5. Obvious follow-up vs non-obvious passthrough: Asking for the APK/file mentioned in the report is an obvious follow-up grounded in the report content, so do NOT attach the in-depth research offer.
+6. Respond in Hinglish matching the user's language.
+Let's include:
+￼ Clarify briefly that I can't attach/send a direct ⁠.apk⁠ file directly in chat, lekin neeche diye gaye official GitHub Releases links se aap seedha ready-made APK download karke apne Android phone par install kar sakte hain:
+1. ⁠judejulius/jarvis⁠ (Offline wake-word + Kokoro TTS + App Control):
+￼ Releases link: ⁠https://github.com/judejulius/jarvis/releases⁠
+￼ Latest APK files: ⁠Jarvis-v0.1.0-arm64-v8a.apk⁠ (27.9 MB, zyada tar modern phones ke liye) ya ⁠Jarvis-v0.1.0-armeabi-v7a.apk⁠ (32-bit ARM phones ke liye). [1]
+￼ Install karne ke baad browser/file manager se "Install unknown apps" allow karein aur app khol kar setup walkthrough follow karein. [1]
+2. ⁠AbuZar-Ansarii/Jarvis⁠ (Continuous listening + Parallel tasks + Air gestures):
+￼ Releases link: ⁠https://github.com/AbuZar-Ansarii/Jarvis/releases⁠
+￼ Latest APK: ⁠JARVIS-v1.1.0.apk⁠ (Android 8.0+ / API 26+). [1]
+￼ Setup ke dauran Accessibility, Microphone permissions on karein. [1]
+3. ⁠AnaaySampat/jarvis⁠ (Phone + Windows PC & TV control):
+￼ Repo/Releases: ⁠https://github.com/AnaaySampat/jarvis⁠ (latest signed arm64 APK yahan ke Releases section se milta hai). [1]
+￼ Note: Install karte waqt Google Play Protect warning dikha sakta hai kyunki app Accessibility permission use karta hai. [1]
+Let's also note a quick security tip: sideload karte waqt hamesha apni personal/restricted API key (Google AI Studio, Groq, etc.) use karein, aur source verify kiye bina blind permissions na dein. [1]
+And just in case they meant a report file, add one short line: "Agar aapko upar wali poori guide Markdown/text file ke format mein copy karni hai, to bata dijiye main de dunga."
+Keep it clean, helpful, concise, and strictly formatted.Main yahan chat mein seedha ⁠.apk⁠ file attach nahi kar sakta, lekin aap neeche diye gaye official GitHub Releases links se ready-made Jarvis Android APK seedha download karke install kar sakte hain:
+Zaroori Notes: [1]
+(Agar aap upar wali report ka text/Markdown file format chah rahe the, to bata dijiye—main poora copy-ready block mein de dunga.)
+
+1. https://github.com/judejulius/jarvis/releases (Releases · judejulius/jarvis - GitHub)
+2. https://aryan-0001.github.io/Jarvis-AI/ (J.A.R.V.I.S. | Android & Windows Voice Assistant)
