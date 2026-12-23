@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ARAV AI</string>
+    <string name="accessibility_service_description">Lets ARAV read your screen and tap/scroll/type on your behalf when you ask it to, e.g. "open settings" or "scroll down".</string>
+    <string name="foreground_service_notification_title">ARAV is listening</string>
+    <string name="foreground_service_notification_text">Say "Hey ARAV" to start a command</string>
+</resources>
